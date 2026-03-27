@@ -189,3 +189,13 @@ Fri Mar 27 06:05:25 PM UTC 2026:
  tests:  1|5
 total_score: 10/60
 60b5eae
+Fri Mar 27 06:18:56 PM UTC 2026: 
+ list.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushCurrent’:
+list.c:83:5: error: ‘else’ without a previous ‘if’
+   83 |     else{
+      |     ^~~~
+7f4885a
