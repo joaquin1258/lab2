@@ -177,3 +177,9 @@ list.c:89:17: error: ‘List’ {aka ‘struct List’} has no member named ‘n
    89 |             list->nuevo->next=aux;
       |                 ^~
 4313e24
+Fri Mar 27 06:03:35 PM UTC 2026: 
+ list.c | 6 +++---
+ 1 file changed, 3 insertions(+), 3 deletions(-)
+ tests:  0|6
+total_score: 0/60
+5b3e8e2

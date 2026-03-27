@@ -83,10 +83,10 @@ void pushCurrent(List * list, void * data) {
     else{
         list->current->next=nuevo;
         nuevo->prev=list->current;
-        if(list->nuevo->next!=NULL){
-            Node* aux=list->nuevo->next;
+        if(nuevo->next!=NULL){
+            Node* aux=nuevo->next;
             aux->prev=nuevo;
-            list->nuevo->next=aux;
+            nuevo->next=aux;
             
         }
     }
