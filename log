@@ -37,3 +37,49 @@ list.c:88:41: error: ‘List’ {aka ‘struct List’} has no member named ‘n
       |                                         ^~
 cc1: all warnings being treated as errors
 4d585ea
+Fri Mar 27 06:01:21 PM UTC 2026: 
+ list.c | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushCurrent’:
+list.c:79:5: error: unknown type name ‘node’; did you mean ‘Node’?
+   79 |     node* nuevo=createNode(data);
+      |     ^~~~
+      |     Node
+list.c:79:17: error: initialization of ‘int *’ from incompatible pointer type ‘Node *’ [-Wincompatible-pointer-types]
+   79 |     node* nuevo=createNode(data);
+      |                 ^~~~~~~~~~
+list.c:81:19: error: comparison of distinct pointer types lacks a cast [-Werror=compare-distinct-pointer-types]
+   81 |         list->head==nuevo;
+      |                   ^~
+list.c:81:19: error: statement with no effect [-Werror=unused-value]
+   81 |         list->head==nuevo;
+      |         ~~~~~~~~~~^~~~~~~
+list.c:84:28: error: comparison of distinct pointer types lacks a cast [-Werror=compare-distinct-pointer-types]
+   84 |         list->current->next==nuevo;
+      |                            ^~
+list.c:84:28: error: statement with no effect [-Werror=unused-value]
+   84 |         list->current->next==nuevo;
+      |         ~~~~~~~~~~~~~~~~~~~^~~~~~~
+list.c:85:13: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   85 |         list->nuevo->prev=list->current;
+      |             ^~
+list.c:86:16: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   86 |         if(list->nuevo->next!=NULL){
+      |                ^~
+list.c:87:13: error: unknown type name ‘node’; did you mean ‘Node’?
+   87 |             node* aux=list->nuevo->next;
+      |             ^~~~
+      |             Node
+list.c:87:27: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   87 |             node* aux=list->nuevo->next;
+      |                           ^~
+list.c:88:17: error: ‘List’ {aka ‘struct List’} has no member named ‘aux’
+   88 |             list->aux->prev=nuevo;
+      |                 ^~
+list.c:89:17: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   89 |             list->nuevo->next=aux;
+      |                 ^~
+cc1: all warnings being treated as errors
+22c960d
