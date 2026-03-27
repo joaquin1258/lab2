@@ -89,6 +89,13 @@ void pushCurrent(List * list, void * data) {
             nuevo->next=aux;
             
         }
+        else{
+            nuevo->next=NULL;
+            list->tail=nuevo;
+
+
+            
+        }
     }
     
 }
