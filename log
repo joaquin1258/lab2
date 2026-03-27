@@ -1,0 +1,39 @@
+Fri Mar 27 05:52:41 PM UTC 2026: 
+ list.c | 22 ++++++++++++++++++++++
+ 1 file changed, 22 insertions(+)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushCurrent’:
+list.c:79:5: error: unknown type name ‘node’; did you mean ‘Node’?
+   79 |     node* nuevo=createNode(data);
+      |     ^~~~
+      |     Node
+list.c:79:17: error: initialization of ‘int *’ from incompatible pointer type ‘Node *’ [-Wincompatible-pointer-types]
+   79 |     node* nuevo=createNode(data);
+      |                 ^~~~~~~~~~
+list.c:82:19: error: comparison of distinct pointer types lacks a cast [-Werror=compare-distinct-pointer-types]
+   82 |         list->head==nuevo;
+      |                   ^~
+list.c:82:19: error: statement with no effect [-Werror=unused-value]
+   82 |         list->head==nuevo;
+      |         ~~~~~~~~~~^~~~~~~
+list.c:85:28: error: comparison of distinct pointer types lacks a cast [-Werror=compare-distinct-pointer-types]
+   85 |         list->current->next==nuevo;
+      |                            ^~
+list.c:85:28: error: statement with no effect [-Werror=unused-value]
+   85 |         list->current->next==nuevo;
+      |         ~~~~~~~~~~~~~~~~~~~^~~~~~~
+list.c:86:14: error: request for member ‘prev’ in something not a structure or union
+   86 |         nuevo->prev=list->current;
+      |              ^~
+list.c:87:16: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   87 |         if(list->nuevo->next!=NULL){
+      |                ^~
+list.c:88:17: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   88 |             list->nuevo->next->prev=list->nuevo;
+      |                 ^~
+list.c:88:41: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   88 |             list->nuevo->next->prev=list->nuevo;
+      |                                         ^~
+cc1: all warnings being treated as errors
+4d585ea
