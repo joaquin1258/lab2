@@ -161,3 +161,19 @@ list.c:89:17: error: ‘List’ {aka ‘struct List’} has no member named ‘n
    89 |             list->nuevo->next=aux;
       |                 ^~
 ad22b68
+Fri Mar 27 06:03:01 PM UTC 2026: 
+ list.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘pushCurrent’:
+list.c:86:16: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   86 |         if(list->nuevo->next!=NULL){
+      |                ^~
+list.c:87:27: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   87 |             Node* aux=list->nuevo->next;
+      |                           ^~
+list.c:89:17: error: ‘List’ {aka ‘struct List’} has no member named ‘nuevo’
+   89 |             list->nuevo->next=aux;
+      |                 ^~
+4313e24
