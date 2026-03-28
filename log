@@ -341,3 +341,9 @@ list.c:43:12: error: returning ‘int *’ from a function with incompatible ret
    43 |     return lista;
       |            ^~~~~
 605aa55
+Sat Mar 28 06:53:07 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  11|1
+total_score: 50/60
+4a37b0e
