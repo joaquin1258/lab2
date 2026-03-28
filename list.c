@@ -35,13 +35,12 @@ Node * createNode(void * data) {
 // Recuerda reservar memoria al puntero usando malloc o calloc.
 
 List * createList() {
-
-
-
-
-
-    
-     return NULL;
+    list* lista= (list*)malloc(sizeof(list));
+    assert(lista != NULL);
+    lista->head=NULL;
+    lista->tail=NULL;
+    lista->current=NULL;
+    return lsita;
 }
 
 // 2. Programe las funciones void * firstList(List * list) y void * nextList(List * list).

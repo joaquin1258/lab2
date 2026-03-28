@@ -274,3 +274,39 @@ Sat Mar 28 06:46:59 PM UTC 2026:
  tests:  10|2
 total_score: 40/60
 7d9d624
+Sat Mar 28 06:51:28 PM UTC 2026: 
+ list.c | 13 ++++++-------
+ 1 file changed, 6 insertions(+), 7 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘createList’:
+list.c:38:5: error: unknown type name ‘list’; did you mean ‘List’?
+   38 |     list* lista= (list*)malloc(sizeof(list));
+      |     ^~~~
+      |     List
+list.c:38:19: error: ‘list’ undeclared (first use in this function); did you mean ‘List’?
+   38 |     list* lista= (list*)malloc(sizeof(list));
+      |                   ^~~~
+      |                   List
+list.c:38:19: note: each undeclared identifier is reported only once for each function it appears in
+list.c:38:24: error: expected expression before ‘)’ token
+   38 |     list* lista= (list*)malloc(sizeof(list));
+      |                        ^
+list.c:40:10: error: request for member ‘head’ in something not a structure or union
+   40 |     lista->head=NULL;
+      |          ^~
+list.c:41:10: error: request for member ‘tail’ in something not a structure or union
+   41 |     lista->tail=NULL;
+      |          ^~
+list.c:42:10: error: request for member ‘current’ in something not a structure or union
+   42 |     lista->current=NULL;
+      |          ^~
+list.c:43:12: error: ‘lsita’ undeclared (first use in this function); did you mean ‘lista’?
+   43 |     return lsita;
+      |            ^~~~~
+      |            lista
+list.c:44:1: error: control reaches end of non-void function [-Werror=return-type]
+   44 | }
+      | ^
+cc1: all warnings being treated as errors
+7888097
