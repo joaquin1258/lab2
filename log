@@ -372,3 +372,15 @@ Sun Mar 29 08:47:03 PM UTC 2026:
  tests:  11|1
 total_score: 50/60
 be3c45f
+Sun Mar 29 08:52:47 PM UTC 2026: 
+ list.c | 6 ++++--
+ 1 file changed, 4 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:179:13: error: ‘siguiente’ undeclared (first use in this function); did you mean ‘sigevent’?
+  179 |         if (siguiente!=NULL){
+      |             ^~~~~~~~~
+      |             sigevent
+list.c:179:13: note: each undeclared identifier is reported only once for each function it appears in
+d59ad77
