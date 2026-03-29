@@ -155,6 +155,25 @@ void * popBack(List * list) {
 // Nota: El current debe quedar apuntando al nodo siguiente del eliminado.
 
 void * popCurrent(List * list) {
+    /*if (list->current==NULL){
+        return;
+    }
+    if(list->current==list->head){
+        void* datoaux=list->current->data;
+
+        free(list->current);
+        return datoaux;
+        
+    }*/
+
+
+
+    
+    
+
+
+
+    
     return NULL;
 }
 
