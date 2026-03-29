@@ -384,3 +384,9 @@ list.c:179:13: error: ‘siguiente’ undeclared (first use in this function); d
       |             sigevent
 list.c:179:13: note: each undeclared identifier is reported only once for each function it appears in
 d59ad77
+Sun Mar 29 08:53:24 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  11|1
+total_score: 50/60
+d0a66cd
