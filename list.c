@@ -176,9 +176,9 @@ void * popCurrent(List * list) {
         list->current=list->head;
     }
     else{
-        if (list->current->next!=NULL){
-            Node* siguiente=list->current->next;
-            Node* previo=list->current->prev;
+        Node* siguiente=list->current->next;
+        Node* previo=list->current->prev
+        if (siguiente!=NULL){
             siguiente->prev=previo;
             list->current=siguiente;
         }

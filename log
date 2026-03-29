@@ -390,3 +390,23 @@ Sun Mar 29 08:53:24 PM UTC 2026:
  tests:  11|1
 total_score: 50/60
 d0a66cd
+Sun Mar 29 08:53:53 PM UTC 2026: 
+ list.c | 4 ++--
+ 1 file changed, 2 insertions(+), 2 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:181:9: error: expected ‘,’ or ‘;’ before ‘if’
+  181 |         if (siguiente!=NULL){
+      |         ^~
+list.c:185:9: error: ‘else’ without a previous ‘if’
+  185 |         else{
+      |         ^~~~
+list.c:180:15: error: unused variable ‘previo’ [-Werror=unused-variable]
+  180 |         Node* previo=list->current->prev
+      |               ^~~~~~
+list.c:179:15: error: unused variable ‘siguiente’ [-Werror=unused-variable]
+  179 |         Node* siguiente=list->current->next;
+      |               ^~~~~~~~~
+cc1: all warnings being treated as errors
+af7a96e
