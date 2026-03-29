@@ -410,3 +410,9 @@ list.c:179:15: error: unused variable ‘siguiente’ [-Werror=unused-variable]
       |               ^~~~~~~~~
 cc1: all warnings being treated as errors
 af7a96e
+Sun Mar 29 08:54:14 PM UTC 2026: 
+ list.c | 2 +-
+ 1 file changed, 1 insertion(+), 1 deletion(-)
+ tests:  11|1
+total_score: 50/60
+bd4948e
