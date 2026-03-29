@@ -353,3 +353,16 @@ Sun Mar 29 05:56:31 PM UTC 2026:
  tests:  11|1
 total_score: 50/60
 4bfcb8c
+Sun Mar 29 08:46:30 PM UTC 2026: 
+ list.c | 32 +++++++++++++++++++++++---------
+ 1 file changed, 23 insertions(+), 9 deletions(-)
+Compilation failed
+In file included from test.c:5:
+list.c: In function ‘popCurrent’:
+list.c:159:9: error: ‘return’ with no value, in function returning non-void [-Wreturn-mismatch]
+  159 |         return;
+      |         ^~~~~~
+list.c:157:8: note: declared here
+  157 | void * popCurrent(List * list) {
+      |        ^~~~~~~~~~
+a5f58a3
