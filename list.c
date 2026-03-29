@@ -156,7 +156,7 @@ void * popBack(List * list) {
 
 void * popCurrent(List * list) {
     if (list->current==NULL){
-        return;
+        return NULL;
     }
     void* datoaux=list->current->data;
 
